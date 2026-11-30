@@ -1247,7 +1247,7 @@ $$
 
 Arslanov 完备性准则揭示了一个有趣的事实：**对于 c.e. 集合而言，能够计算一个没有不动点的函数，已经足以获得计算所有 c.e. 集合的能力.** 换句话说，如果一个 c.e. 集合还没有达到完备的程度，那么它所能计算的任何全函数都必然存在不动点.
 
-_习题 3.3. (★)_ **Kleene-Post 定理 (1954)** 断言存在集合 $A, B\le_T K$ 使得既没有 $A\le_T B$ 也没有 $B\le_T A$，这样的一对集合称为**图灵不可比较的 (Turing-incomparable)**. 证明：$`\emptyset <_T A, B <_T K`$. 注：这里的 $A, B$ 不一定是 c.e. 的；后来 **Friedberg-Muchnik 定理 (1956, 1957)** 证明了存在一对图灵不可比较的 c.e. 集，其中发明并使用的**有穷损害优先方法 (finite injury priority method)** 是可计算性理论中的有力工具.
+_习题 3.3. (★)_ **Kleene-Post 定理 (1954)** 证明了存在一对集合 $A, B\le_T K$ 使得既没有 $A\le_T B$ 也没有 $B\le_T A$，这样的一对集合称为**图灵不可比较的 (Turing-incomparable)**. 证明：$`\emptyset <_T A, B <_T K`$. 注：这里的 $A, B$ 不一定是 c.e. 的；后来的 **Friedberg-Muchnik 定理 (1956, 1957)** 证明了存在一对图灵不可比较的 c.e. 集，其中发明并使用的**有穷损害优先方法 (finite injury priority method)** 是可计算性理论中的有力工具.
 
 ### 预完备编号和 Ershov 递归定理
 
