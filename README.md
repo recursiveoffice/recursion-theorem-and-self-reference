@@ -914,7 +914,7 @@ $$
 
 上面的图灵归约定义，讨论的是集合与集合之间的关系，但同样的概念也可以推广到自然数值函数. 对于一个集合 $B$ 和全函数 $f:\mathbb N\to\mathbb N$，如果存在一个能够访问 $B$ 的谕示、并计算出 $f$ 的程序，就记为 $f\le_T B$. 这里程序的输出不必是 $0/1$，而可以是任意自然数.
 
-互相可图灵归约的集合称为**图灵等价 (Turing equivalent)**，记作 $A\equiv_T B$. 如果 $A\le_T B$ 但 $B\not\le_T A$，记作 $A <_T B$. 一个集合 $A$ 及其所有图灵等价集合组成的“集合的集合”称为 $A$ 所在的**图灵度 (Turing degree)**. 本文不会展开讲图灵度理论. 
+如果 $A\le_T B$ 但 $B\not\le_T A$，则记作 $A <_T B$. 互相可图灵归约的集合称为**图灵等价 (Turing equivalent)**，记作 $A\equiv_T B$. 一个集合 $A$ 及其所有图灵等价集合组成的“集合的集合”称为 $A$ 所在的**图灵度 (Turing degree)**. 本文不会展开讲图灵度理论. 
 
 图灵归约的一个重要性质，是对于任何输入 $x$，$`\Phi_e^B(x)`$ 对应的计算只访问 $B$ 的有限个点. 如果进一步限制 $e$ 本身的执行步数，我们会用到这样的记号 $\Phi_{e,s}^{B,u}(x)\downarrow$，它表示程序 $e$ 在以 $B$ 为谕示的情况下，在输入 $x$ 上在 $s$ 步内停机，并且整个过程只向 $B$ 查询 $\le u$ 的数字. 
 
@@ -922,7 +922,7 @@ $$
 
 _习题 3.1. (★)_ 证明停机问题不能多一归约到它的补集.
 
-_习题 3.2. (★★)_ 给定集合 $A$，定义 $A^\prime=\lbrace x:\Phi_x^A(x)\downarrow\rbrace$ 为 $A$ 的**图灵跳跃 (Turing jump)**. 证明：(1) $A^\prime <_T A$ (2) $A\le_T B\Rightarrow A^\prime\le_m B^\prime$.
+_习题 3.2. (★★)_ 给定集合 $A$，定义 $A^\prime=\lbrace x:\Phi_x^A(x)\downarrow\rbrace$ 为 $A$ 的**图灵跳跃 (Turing jump)**. 证明：(1) $A <_T A^\prime$ (2) $A\le_T B\Rightarrow A^\prime\le_m B^\prime$.
 
 ### 极限可计算集、极限引理、收敛模引理
 
