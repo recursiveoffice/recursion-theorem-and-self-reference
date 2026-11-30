@@ -530,7 +530,7 @@ $$
 
 $$
 \forall y,
-f(n(y),y)\downarrow\rightarrow
+f(n(y),y)\downarrow\Rightarrow
 \varphi_{n(y)}=\varphi_{f(n(y),y)}.
 $$
 
