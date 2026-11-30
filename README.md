@@ -914,7 +914,7 @@ $$
 
 上面的图灵归约定义，讨论的是集合与集合之间的关系，但同样的概念也可以推广到自然数值函数. 对于一个集合 $B$ 和全函数 $f:\mathbb N\to\mathbb N$，如果存在一个能够访问 $B$ 的谕示、并计算出 $f$ 的程序，就记为 $f\le_T B$. 这里程序的输出不必是 $0/1$，而可以是任意自然数.
 
-互相可图灵归约的集合称为**图灵等价 (Turing equivalent)**，一个集合 $A$ 及其所有图灵等价集合组成的“集合的集合”称为 $A$ 所在的**图灵度 (Turing degree)**. 本文不会展开讲图灵度理论. 
+互相可图灵归约的集合称为**图灵等价 (Turing equivalent)**，记作 $A\equiv_T B$. 如果 $A\le_T B$ 但 $B\not\le_T A$，记作 $A <_T B$. 一个集合 $A$ 及其所有图灵等价集合组成的“集合的集合”称为 $A$ 所在的**图灵度 (Turing degree)**. 本文不会展开讲图灵度理论. 
 
 图灵归约的一个重要性质，是对于任何输入 $x$，$`\Phi_e^B(x)`$ 对应的计算只访问 $B$ 的有限个点. 如果进一步限制 $e$ 本身的执行步数，我们会用到这样的记号 $\Phi_{e,s}^{B,u}(x)\downarrow$，它表示程序 $e$ 在以 $B$ 为谕示的情况下，在输入 $x$ 上在 $s$ 步内停机，并且整个过程只向 $B$ 查询 $\le u$ 的数字. 
 
@@ -922,7 +922,7 @@ $$
 
 _习题 3.1. (★)_ 证明停机问题不能多一归约到它的补集.
 
-_习题 3.2. (★★)_ 给定集合 $A$，定义 $A^\prime=\lbrace x:\Phi_x^A(x)\downarrow\rbrace$ 为 $A$ 的**图灵跳跃 (Turing jump)**. 证明：(1) $A^\prime\not\le_T A$ (2) $A\le_T B\Rightarrow A^\prime\le_m B^\prime$.
+_习题 3.2. (★★)_ 给定集合 $A$，定义 $A^\prime=\lbrace x:\Phi_x^A(x)\downarrow\rbrace$ 为 $A$ 的**图灵跳跃 (Turing jump)**. 证明：(1) $A^\prime <_T A$ (2) $A\le_T B\Rightarrow A^\prime\le_m B^\prime$.
 
 ### 极限可计算集、极限引理、收敛模引理
 
@@ -1247,7 +1247,7 @@ $$
 
 Arslanov 完备性准则揭示了一个有趣的事实：**对于 c.e. 集合而言，能够计算一个没有不动点的函数，已经足以获得计算所有 c.e. 集合的能力.** 换句话说，如果一个 c.e. 集合还没有达到完备的程度，那么它所能计算的任何全函数都必然存在不动点.
 
-可计算性理论中著名的 **Friedberg-Muchnik 定理 (1956, 1957)** 构造了一个不完备且不可计算的 c.e. 集，其中发明并使用的**有穷损害优先方法 (finite injury priority method)** 也是可计算性理论中的有力工具.
+**Kleene-Post 定理 (1954)** 构造了一对集合 $A, B$ 使得 $\emptyset <_T A, B <_T K$，但是 $A, B$ 不一定是 c.e. 的. 后来 **Friedberg-Muchnik 定理 (1956, 1957)** 构造了一个不完备且不可计算的 c.e. 集，其中发明并使用的**有穷损害优先方法 (finite injury priority method)** 是可计算性理论中的有力工具.
 
 ### 预完备编号和 Ershov 递归定理
 
