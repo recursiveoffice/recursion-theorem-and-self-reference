@@ -701,7 +701,7 @@ $$
 
 所以，无限的递归可枚举集合 $W$ 不可能存在. 
 
-_习题 2.8. (★★★)_ 设全可计算函数 $f$ 的值域 $\mathsf{range}(f)$ 满足：当把值域中的自然数看作编号时，它们对应的都是全可计算函数，即 $\forall j\in \mathsf{range}(f), \forall x, \varphi_j(x)\downarrow$. 证明：(1) 存在全可计算函数不属于集合 $\lbrace \varphi_j: j\in \mathsf{range}(f)\rbrace$；(2) 集合 $\lbrace j\in \mathsf{range}(f):forall k\in \mathsf{range}(f), k<j\rightarrow \varphi_k\ne \varphi_j\rbrace$ 是递归可枚举的；(3) 如果 $\mathsf{range}(f)$ 是无限的，则 $\mathsf{range}(f)$ 中存在无限个编号，使得它们都不是相应的全可计算函数的最小编号.
+_习题 2.8. (★★★)_ 设全可计算函数 $f$ 的值域 $\mathsf{range}(f)$ 满足：当把值域中的自然数看作编号时，它们对应的都是全可计算函数，即 $\forall j\in \mathsf{range}(f), \forall x, \varphi_j(x)\downarrow$. 证明：(1) 存在全可计算函数不属于集合 $\lbrace \varphi_j: j\in \mathsf{range}(f)\rbrace$；(2) 集合 $\lbrace j\in \mathsf{range}(f):\forall k\in \mathsf{range}(f), k<j\rightarrow \varphi_k\ne \varphi_j\rbrace$ 是递归可枚举的；(3) 如果 $\mathsf{range}(f)$ 是无限的，则 $\mathsf{range}(f)$ 中存在无限个编号，使得它们都不是相应的全可计算函数的最小编号.
 
 ### Blum 公理系和抽象复杂性理论
 
